@@ -72,4 +72,6 @@ Gereksinim: Windows, .NET SDK, Ollama ve indirilmiş bir model.
 
 ## Öğrenci
 
-Esmanur Ulu - 250541132
+Ad Soyad: Esmanur Ulu
+
+Öğrenci No: 250541132
